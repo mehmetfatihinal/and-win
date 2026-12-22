@@ -1,0 +1,15 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+
+# Gradle / Android Studio caches
+.gradle/
+8.13/
+buildOutputCleanup/
+caches/
+vcs-1/
+file-system.probe
+*.iml
+.DS_Store
