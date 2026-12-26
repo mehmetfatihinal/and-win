@@ -1,17 +1,17 @@
 # and-win
 
-Android cihazdan gelen arama bildirimlerini yerel ağ üzerinden Windows masaüstü bildirimine (Toast Notification) dönüştüren C# / .NET 8 sunucu projesi.
+C# / .NET 8 server project that forwards incoming Android call notifications over a local network as Windows desktop Toast Notifications.
 
-## Yapı
+## Structure
 
-- `WindowsServer/` — ASP.NET Core tabanlı Windows sunucu uygulaması (`Program.cs`, `WindowsSunucu.csproj`, `Dockerfile`, `appsettings.json`)
-- Sunucu yerel IP adresini algılar ve `9090` portu üzerinden istekleri dinler.
+- `WindowsServer/` — ASP.NET Core Windows server application (`Program.cs`, `WindowsSunucu.csproj`, `Dockerfile`, `appsettings.json`)
+- Automatically detects the local IP address and listens for incoming requests on port `9090`.
 
-## Çalıştırma
+## Running
 
 ```bash
 cd WindowsServer
 dotnet run
 ```
 
-Not: Proje `CommunityToolkit.WinUI.Notifications` kullandığı için Windows hedef platformu (`net8.0-windows10.0.19041.0`) gerektirir.
+Note: Because this project uses `CommunityToolkit.WinUI.Notifications`, it targets Windows (`net8.0-windows10.0.19041.0`).
